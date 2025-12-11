@@ -18,7 +18,7 @@ public class UsersTest extends BaseTest {
 
     @Test
     void checkStatusCode() {
-        Assertions.assertEquals(response.statusCode(), 201);
+        Assertions.assertEquals(response.statusCode(), 200);
     }
 
     @Test
